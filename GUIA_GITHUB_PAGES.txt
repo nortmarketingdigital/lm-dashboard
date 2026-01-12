@@ -1,0 +1,248 @@
+# 🚀 COMO HOSPEDAR GRÁTIS NO GITHUB PAGES
+
+## ⚡ PASSO A PASSO COMPLETO
+
+### 📋 O QUE VOCÊ VAI PRECISAR
+- [ ] Conta no GitHub (gratuita)
+- [ ] Arquivos do dashboard baixados
+- [ ] 10 minutos
+
+---
+
+## 🎯 PASSO 1: CRIAR CONTA NO GITHUB (se não tiver)
+
+1. Acesse: https://github.com
+2. Clique em **Sign Up**
+3. Preencha:
+   - Email
+   - Senha
+   - Nome de usuário (ex: `seunome-cs`)
+4. Verifique o email
+5. Pronto! ✅
+
+---
+
+## 📁 PASSO 2: CRIAR REPOSITÓRIO
+
+1. No GitHub, clique no **+** (canto superior direito)
+2. Selecione **New repository**
+3. Preencha:
+   - **Repository name:** `dashboard-cs` (pode ser outro nome)
+   - **Description:** Dashboard de Customer Success
+   - Marque **Public** (para GitHub Pages grátis funcionar)
+   - Marque **Add a README file**
+4. Clique em **Create repository**
+
+✅ Repositório criado!
+
+---
+
+## ⬆️ PASSO 3: FAZER UPLOAD DOS ARQUIVOS
+
+### Opção A: Upload pela Interface (MAIS FÁCIL)
+
+1. No seu repositório, clique em **Add file** → **Upload files**
+2. Arraste os arquivos:
+   - `Dashboard_CS_Executivo.html`
+   - `Dashboard_CS_Google_Sheets.xlsx`
+3. **IMPORTANTE:** Renomeie `Dashboard_CS_Executivo.html` para `index.html`
+4. Role até o final e clique em **Commit changes**
+
+✅ Arquivos enviados!
+
+### Opção B: Via Git (Terminal)
+
+```bash
+# 1. Baixar o repositório
+git clone https://github.com/SEU-USUARIO/dashboard-cs.git
+cd dashboard-cs
+
+# 2. Copiar arquivos para a pasta
+# (copie Dashboard_CS_Executivo.html e renomeie para index.html)
+
+# 3. Adicionar arquivos
+git add .
+git commit -m "Adicionar dashboard"
+git push origin main
+```
+
+---
+
+## 🌐 PASSO 4: ATIVAR GITHUB PAGES
+
+1. No repositório, clique em **Settings** (⚙️)
+2. Na barra lateral esquerda, clique em **Pages**
+3. Em **Source**, selecione:
+   - **Branch:** `main`
+   - **Folder:** `/ (root)`
+4. Clique em **Save**
+5. Aguarde 1-2 minutos
+
+✅ Site publicado!
+
+---
+
+## 🎉 PASSO 5: ACESSAR SEU DASHBOARD
+
+Seu dashboard estará disponível em:
+
+```
+https://SEU-USUARIO.github.io/dashboard-cs
+```
+
+**Exemplo:**
+Se seu usuário é `joaosilva`, o link será:
+```
+https://joaosilva.github.io/dashboard-cs
+```
+
+---
+
+## 📝 ESTRUTURA FINAL DO REPOSITÓRIO
+
+```
+dashboard-cs/
+├── index.html                        ← Dashboard (RENOMEADO)
+├── Dashboard_CS_Google_Sheets.xlsx   ← Planilha modelo
+├── README.md                         ← Descrição do projeto
+└── docs/                             ← (opcional)
+    ├── GUIA_DE_USO.txt
+    └── screenshots/
+```
+
+---
+
+## 🔄 COMO ATUALIZAR O DASHBOARD
+
+### Opção 1: Pela Interface
+
+1. Vá no repositório
+2. Clique no arquivo `index.html`
+3. Clique no ícone de lápis (✏️ Edit)
+4. Faça as alterações
+5. Role até o final → **Commit changes**
+
+### Opção 2: Via Upload
+
+1. Vá no repositório
+2. Clique em **Add file** → **Upload files**
+3. Arraste o novo `index.html`
+4. Marque **Replace existing files**
+5. **Commit changes**
+
+**⏱️ O site atualiza automaticamente em 1-2 minutos!**
+
+---
+
+## ⚙️ CONFIGURAÇÕES IMPORTANTES
+
+### ✅ Para Funcionar 100%
+
+1. **Nome do arquivo DEVE ser `index.html`** (não pode ser outro)
+2. **Repositório DEVE ser Public** (ou ter GitHub Pro)
+3. **Branch deve estar em `main`** (não `master`)
+
+### 🎨 Personalizar URL (Opcional)
+
+Você pode usar um domínio próprio:
+
+1. Compre um domínio (ex: `dashboard-cs.com.br`)
+2. No GitHub Pages Settings, adicione o domínio em **Custom domain**
+3. Configure o DNS do domínio apontando para GitHub
+
+---
+
+## 🆘 PROBLEMAS COMUNS
+
+### ❌ "404 - Página não encontrada"
+
+**Solução:**
+- Verifique se o arquivo se chama `index.html` (não `Dashboard_CS_Executivo.html`)
+- Aguarde 2-3 minutos após ativar GitHub Pages
+- Limpe o cache do navegador (Ctrl + Shift + R)
+
+### ❌ "Erro ao carregar dados"
+
+**Solução:**
+- Verifique se a planilha Google Sheets está publicada
+- Teste o link CSV diretamente no navegador
+- Veja o Console do navegador (F12) para erros
+
+### ❌ "Site não atualiza"
+
+**Solução:**
+- Aguarde 2-3 minutos após fazer commit
+- Limpe o cache (Ctrl + Shift + Delete)
+- Force refresh (Ctrl + Shift + R)
+
+---
+
+## 🔗 LINKS ÚTEIS
+
+- **GitHub Pages Docs:** https://pages.github.com
+- **Seu Repositório:** `https://github.com/SEU-USUARIO/dashboard-cs`
+- **Seu Dashboard:** `https://SEU-USUARIO.github.io/dashboard-cs`
+
+---
+
+## 📊 EXEMPLO COMPLETO
+
+```
+1. Criar repositório "dashboard-cs"
+2. Upload de index.html
+3. Settings → Pages → main → Save
+4. Acessar: https://seu-usuario.github.io/dashboard-cs
+5. Configurar Google Sheets no dashboard
+6. Pronto! 🎉
+```
+
+---
+
+## 💡 DICAS PRO
+
+### 📱 Adicionar ao Home Screen (Mobile)
+
+Quando alguém acessar pelo celular:
+1. Menu (⋮) → **Adicionar à tela inicial**
+2. O dashboard vira um "app"!
+
+### 🔒 Segurança
+
+- ✅ Link do Google Sheets fica no localStorage do usuário
+- ✅ Zero dados salvos em servidor
+- ✅ Totalmente seguro e privado
+
+### 🚀 Performance
+
+Seu dashboard carrega em menos de 1 segundo porque:
+- HTML puro (sem frameworks)
+- CSS inline
+- Zero dependências
+
+---
+
+## ✅ CHECKLIST FINAL
+
+- [ ] Conta GitHub criada
+- [ ] Repositório "dashboard-cs" criado
+- [ ] Arquivo renomeado para `index.html`
+- [ ] Upload feito
+- [ ] GitHub Pages ativado
+- [ ] Link testado: `https://seu-usuario.github.io/dashboard-cs`
+- [ ] Planilha Google Sheets publicada
+- [ ] Dashboard configurado e funcionando
+
+**🎉 PARABÉNS! SEU DASHBOARD ESTÁ NO AR!**
+
+---
+
+## 📞 SUPORTE
+
+Dúvidas? Verifique:
+1. Console do navegador (F12)
+2. GitHub Actions (aba Actions no repo)
+3. Status do GitHub Pages (Settings → Pages)
+
+**Tempo total:** ~10 minutos
+**Custo:** R$ 0,00 (100% grátis!)
+**Hospedagem:** Ilimitada e rápida

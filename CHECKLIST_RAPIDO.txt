@@ -1,0 +1,51 @@
+# ✅ CHECKLIST RÁPIDO - GITHUB PAGES
+
+## 🚀 HOSPEDAR EM 5 MINUTOS
+
+### 1️⃣ CRIAR REPOSITÓRIO
+- [ ] Acesse https://github.com
+- [ ] Clique no **+** → **New repository**
+- [ ] Nome: `dashboard-cs`
+- [ ] Marque **Public**
+- [ ] Marque **Add README**
+- [ ] Clique em **Create repository**
+
+### 2️⃣ FAZER UPLOAD
+
+- [ ] Clique em **Add file** → **Upload files**
+- [ ] Arraste estes arquivos:
+  - ✅ `index.html` (o dashboard)
+  - ✅ `README.md`
+  - ✅ `Dashboard_CS_Google_Sheets.xlsx`
+  - ✅ `LICENSE`
+- [ ] Clique em **Commit changes**
+
+### 3️⃣ ATIVAR GITHUB PAGES
+
+1. Vá em **Settings** (⚙️)
+2. Clique em **Pages** (barra lateral)
+3. Em **Source**, selecione `main` branch
+4. Clique em **Save**
+5. Aguarde 2 minutos
+
+### ✅ PRONTO!
+
+Seu dashboard estará em:
+```
+https://seu-usuario.github.io/dashboard-cs
+```
+
+---
+
+## 📦 RESUMO ULTRA RÁPIDO
+
+```
+1. Criar repositório (público)
+2. Upload de index.html + outros arquivos
+3. Settings → Pages → main → Save
+4. Acessar o link gerado
+```
+
+**⏱️ Tempo: 5-10 minutos**
+**💰 Custo: R$ 0,00**
+**🚀 Resultado: Dashboard online!**
